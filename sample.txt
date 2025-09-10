@@ -1,2 +1,3 @@
 간단한 git 명령
 add: 변경된 파일
+commit: stage에 추가된 파일 커밋
